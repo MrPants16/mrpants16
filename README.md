@@ -21,7 +21,7 @@ In school I've worked in **Python** and built full-stack applications with **Jav
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Python (typed, MyPy), JavaScript, C#, Java, Lua, SQL |
+| **Languages** | Python (typed, MyPy), JavaScript, C#, Java, Go, SQL |
 | **Full Stack** | JavaScript with React, C#, Java |
 | **Web** | HTML, CSS, JavaScript, React, responsive multi-page sites |
 | **Security & Privacy** | Privacy-first design, secure coding practices, protecting user data |
@@ -35,7 +35,7 @@ In school I've worked in **Python** and built full-stack applications with **Jav
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
