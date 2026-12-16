@@ -48,13 +48,15 @@ In school I've worked in **Python** and built full-stack applications with **Jav
 
 ## 💼 Featured Work
 
-### 🌐 Web Development
+### ⭐ Primary Project: [West Coast Comic Press](https://fixyourcomics.com)
+**Live site: [fixyourcomics.com](https://fixyourcomics.com)** · *Python, Flask, SQLite, HTML/CSS/JS, Docker, Cloudflare*
 
-**[Miller Admin](https://github.com/MrPants16/milleradmin)** · *HTML, CSS, JavaScript*
-A multi-page business website for a remote administrative services company: home, services, about and contact pages, covering bookkeeping, virtual assistance and business operations support.
-
-**[Fatherly Group](https://github.com/MrPants16/Fatherly-Group)** · *HTML, CSS, JavaScript*
-A themed blog site with profile pages, a favorite-pick poll with a live tally, and posts you can filter by length, language and subject, all built with plain JavaScript.
+The full-stack website for a comic pressing and grading business, running in production.
+- **Customer accounts:** customers sign up, submit comics for pressing or CGC grading, message the shop and report site issues.
+- **Live home page:** announcements, before/after photos, upcoming events, affiliates and live counters of books waiting for the next CGC shipment.
+- **Admin tools:** admins manage the site from their Account page, and a separate local-network admin tool handles roles, account deletion and the full audit log.
+- **Security built in:** hashed passwords, CSRF protection, rate limits and lockout after failed sign-ins, and an audit log of account activity.
+- **Tested and deployed:** a pytest suite covers auth, security, submissions and status codes. The app runs on gunicorn in Docker behind Cloudflare.
 
 ### 🎮 Games
 
@@ -77,7 +79,6 @@ In-game automation for Minecraft's OpenComputers mod, including a reactor contro
 Add a one-line description for each before uncommenting:
 **PantsOS** ·
 **AutoCEC** ·
-**WestCoastComicPress** ·
 -->
 
 ---
