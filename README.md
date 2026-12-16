@@ -1,5 +1,5 @@
 <h1 align="center">Rylan Rees</h1>
-<p align="center"><b>Software Developer · Student of the Game</b></p>
+<p align="center"><b>Full Stack Developer · Student of the Game</b></p>
 
 <p align="center">
   <a href="https://github.com/MrPants16"><img src="https://img.shields.io/badge/GitHub-MrPants16-181717?style=flat&logo=github" alt="GitHub"/></a>
@@ -10,8 +10,8 @@
 
 ## 👋 About Me
 
-I'm Rylan, a developer who likes building practical tools, small games and websites, and automating whatever I can.
-In school I've worked in **Python** and built full-stack applications with **JavaScript (React)**, **C#** and **Java**.
+I'm Rylan, a full stack developer who builds complete web applications, from the front end to the server and database.
+In school I've built full-stack applications with **JavaScript (React)**, **C#** and **Java**, and I also work in **Python**.
 
 🔒 **Privacy and security are my top priority.** I design with user data protection in mind from the start: handling only the data that's needed, keeping secrets out of code and building with secure defaults.
 
@@ -21,11 +21,10 @@ In school I've worked in **Python** and built full-stack applications with **Jav
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Python (typed, MyPy), JavaScript, C#, Java, Go, SQL |
+| **Languages** | JavaScript, C#, Java, Python, Go, SQL |
 | **Full Stack** | JavaScript with React, C#, Java |
 | **Web** | HTML, CSS, JavaScript, React, responsive multi-page sites |
 | **Security & Privacy** | Privacy-first design, secure coding practices, protecting user data |
-| **Libraries** | Pygame, Matplotlib |
 | **Data** | MySQL, JSON data files |
 | **Tools & Platforms** | Git / GitHub, Linux, IFTTT automation |
 
@@ -58,14 +57,6 @@ The full-stack website for a comic pressing and grading business, running in pro
 - **Security built in:** hashed passwords, CSRF protection, rate limits and lockout after failed sign-ins, and an audit log of account activity.
 - **Tested and deployed:** a pytest suite covers auth, security, submissions and status codes. The app runs on gunicorn in Docker behind Cloudflare.
 
-### 🎮 Games
-
-**[Sliders](https://github.com/MrPants16/sliders)** · *Python, Pygame*
-A real-time paddle-and-ball arcade game with player and enemy scoring, randomized launch angles and a debug mode. Fully type-annotated Python.
-
-**[BlackJack](https://github.com/MrPants16/BlackJackGame)** · *Python*
-A terminal Blackjack game with betting and a bankroll that carries over through the session.
-
 ### 📊 Tools & Automation
 
 **[Half-Life Calculator](https://github.com/MrPants16/HalfLife)** · *Python, Matplotlib, JSON*
@@ -80,15 +71,6 @@ Add a one-line description for each before uncommenting:
 **PantsOS** ·
 **AutoCEC** ·
 -->
-
----
-
-## 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=MrPants16&show_icons=true&theme=default&hide_border=true" alt="Rylan's GitHub stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrPants16&layout=compact&hide_border=true" alt="Top languages" height="160"/>
-</p>
 
 ---
 
