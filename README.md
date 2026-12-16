@@ -57,6 +57,16 @@ The full-stack website for a comic pressing and grading business, running in pro
 - **Security built in:** hashed passwords, CSRF protection, rate limits and lockout after failed sign-ins, and an audit log of account activity.
 - **Tested and deployed:** a pytest suite covers auth, security, submissions and status codes. The app runs on gunicorn in Docker behind Cloudflare.
 
+### 🇩🇪 [DeutschPants](https://de.mrpants.ca)
+**Live site: [de.mrpants.ca](https://de.mrpants.ca)** · **Code: [DeutschPants](https://github.com/MrPants16/DeutschPants)** · *Python, Flask, MySQL, HTML/CSS/JS, DeepL API*
+
+A German learning web app with user accounts and progress that's saved for each learner.
+- **Quizzes and practice:** over a dozen quiz types, covering articles (der/die/das), verbs, nouns, plurals, cases, word order, numbers, listening and translation, plus confidence-based word cards.
+- **Daily lessons and progress:** a daily practice session, a progress page and grammar reference pages.
+- **Translator:** a built-in German ↔ English translator using the DeepL API, which also checks translation answers.
+- **Privacy by design:** stores only a username, a password hash and your learning data, with no email, IP history or last-login time. Users can download all their data as JSON or delete their account and everything linked to it.
+- **Account security:** scrypt password hashing, CSRF protection on every POST, rate limits on logins and sign-ups (IPs are hashed), the same error for a wrong username or a wrong password, timing that doesn't reveal which accounts exist, and changing your password signs out every other device.
+
 ### 📊 Tools & Automation
 
 **[Half-Life Calculator](https://github.com/MrPants16/HalfLife)** · *Python, Matplotlib, JSON*
