@@ -11,7 +11,9 @@
 ## 👋 About Me
 
 I'm Rylan, a developer who likes building practical tools, small games and websites, and automating whatever I can.
-I work mostly in **Python**, and I also build with **C#**, **Lua**, **SQL** and front-end web (**HTML / CSS / JavaScript**).
+In school I've worked in **Python** and built full-stack applications with **JavaScript (React)**, **C#** and **Java**.
+
+🔒 **Privacy and security are my top priority.** I design with user data protection in mind from the start: handling only the data that's needed, keeping secrets out of code and building with secure defaults.
 
 ---
 
@@ -19,8 +21,10 @@ I work mostly in **Python**, and I also build with **C#**, **Lua**, **SQL** and 
 
 | Area | Tools |
 | --- | --- |
-| **Languages** | Python (typed, MyPy), C#, Lua, JavaScript, SQL |
-| **Web** | HTML, CSS, JavaScript, responsive multi-page sites |
+| **Languages** | Python (typed, MyPy), JavaScript, C#, Java, Lua, SQL |
+| **Full Stack** | JavaScript with React, C#, Java |
+| **Web** | HTML, CSS, JavaScript, React, responsive multi-page sites |
+| **Security & Privacy** | Privacy-first design, secure coding practices, protecting user data |
 | **Libraries** | Pygame, Matplotlib |
 | **Data** | MySQL, JSON data files |
 | **Tools & Platforms** | Git / GitHub, Linux, IFTTT automation |
@@ -28,8 +32,10 @@ I work mostly in **Python**, and I also build with **C#**, **Lua**, **SQL** and 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" alt="Lua" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
