@@ -61,11 +61,12 @@ The full-stack website for a comic pressing and grading business, running in pro
 **Live site: [de.mrpants.ca](https://de.mrpants.ca)** · **Code: [DeutschPants](https://github.com/MrPants16/DeutschPants)** · *Python, Flask, MySQL, HTML/CSS/JS, DeepL API*
 
 A German learning web app with user accounts and progress that's saved for each learner.
-- **Quizzes and practice:** over a dozen quiz types, covering articles (der/die/das), verbs, nouns, plurals, cases, word order, numbers, listening and translation, plus confidence-based word cards.
-- **Daily lessons and progress:** a daily practice session, a progress page and grammar reference pages.
+- **Quizzes and practice:** over a dozen quiz types, covering articles (der/die/das), verbs, nouns, plurals, cases, word order, listening, translation, numbers and clock times (halb drei, Mitternacht), colours (name the swatch, from Rot to Hellblau and Dunkelgrün at B1/B2) and animals (name the picture with der/die/das). Content spans CEFR levels A1 to B2 and adapts to the levels chosen in your profile, and close answers (over 80% right) in typed and word-order quizzes get one retry.
+- **Daily lessons and progress:** "Heute lernen", a 10-card daily session mixed from every quiz, where a confidence score on each card brings your weakest ones up more often. Plus a progress page, the "Alle Wörter" word list and grammar reference pages.
 - **Translator:** a built-in German ↔ English translator using the DeepL API, which also checks translation answers.
-- **Privacy by design:** stores only a username, a password hash and your learning data, with no email, IP history or last-login time. Users can download all their data as JSON or delete their account and everything linked to it.
-- **Account security:** scrypt password hashing, CSRF protection on every POST, rate limits on logins and sign-ups (IPs are hashed), the same error for a wrong username or a wrong password, timing that doesn't reveal which accounts exist, and changing your password signs out every other device.
+- **Privacy by design:** stores only a username, a password hash, your learning data and an email only if you choose to add one (you always log in with your username), with no IP history or last-login time. Users can download all their data as JSON or delete their account and everything linked to it.
+- **Account security:** scrypt password hashing, CSRF protection on every POST, rate limits on logins and sign-ups (IPs are hashed), the same error for a wrong username or a wrong password, timing that doesn't reveal which accounts exist, a strict Content Security Policy (no inline scripts) with security headers, a secure session cookie, and changing your password signs out every other device.
+- **Engineering:** a pytest suite of about 190 tests, type hints checked with mypy, and SEO and sharing support (sitemap, link previews, and installable on phones via a web app manifest).
 
 ### 📊 Tools & Automation
 
